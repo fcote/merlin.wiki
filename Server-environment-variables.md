@@ -1,5 +1,3 @@
-# Server environment variables
-
 ## Server variables
 
 #####  `ENDPOINT`
